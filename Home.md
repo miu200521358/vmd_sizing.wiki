@@ -10,11 +10,9 @@ MMDモーションデータ（以下、調整VMD）を、モーション作成�
 
 **トレーサー様始めとする各権利者様のご迷惑となる行為はご遠慮下さい。**
 
-## 配布動画
+## 配布動画（シリーズ）
 
-VMDサイジングに複数人数モーション対応とスタンス追加補正を入れてみた【ver5.00】\[[sm37143852](https://www.nicovideo.jp/watch/sm37143852)\]
-
-VMDサイジングを速い・確か・安心にしてみた【ver5.01】\[[sm37848503](https://www.nicovideo.jp/watch/sm37848503)\]
+VMDサイジング・モーションサポーター：　https://www.nicovideo.jp/series/87033
 
 ## 配布URL
 BowRoll(64bit)：　https://bowlroll.net/file/197410
